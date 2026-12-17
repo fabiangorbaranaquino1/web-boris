@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact us | Fruits shop</title>
+  <meta name="claude:search" content="Contact page of a fruit shop built only with Bulma: a form with name, phone number, email and message, beside a photo of lemon slices.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+</head>
+<body>
+
+  <section class="hero is-fullheight">
+
+    <!-- Menú -->
+    <div class="hero-head">
+      <nav class="navbar pt-4" aria-label="Main menu">
+        <div class="container">
+
+          <!-- Móvil: el menú se abre y cierra con <details>, sin JavaScript -->
+          <details class="is-hidden-desktop">
+            <summary class="navbar-brand">
+              <a class="navbar-item" href="index.html">
+                <img src="img/logo-bulma.png" alt="Bulma">
+              </a>
+              <span class="navbar-burger has-text-black">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span class="is-sr-only">Open menu</span>
+              </span>
+            </summary>
+            <div class="navbar-menu is-active">
+              <a class="navbar-item has-text-grey-dark" href="index.html">Home</a>
+              <a class="navbar-item has-text-grey-dark" href="#">Fruits</a>
+              <a class="navbar-item has-text-grey-dark" href="#">Services</a>
+              <a class="navbar-item has-text-black has-text-weight-bold" href="contacto.html" aria-current="page">Contact us</a>
+            </div>
+          </details>
+
+          <!-- Escritorio: logo a la izquierda, enlaces a la derecha -->
+          <div class="navbar-brand is-hidden-touch">
+            <a class="navbar-item" href="index.html">
+              <img src="img/logo-bulma.png" alt="Bulma">
+            </a>
+          </div>
+          <div class="navbar-menu">
+            <div class="navbar-end">
+              <a class="navbar-item has-text-grey-dark" href="index.html">Home</a>
+              <a class="navbar-item has-text-grey-dark" href="#">Fruits</a>
+              <a class="navbar-item has-text-grey-dark" href="#">Services</a>
+              <a class="navbar-item has-text-black has-text-weight-bold" href="contacto.html" aria-current="page">Contact us</a>
+            </div>
+          </div>
+
+        </div>
+      </nav>
+    </div>
+
+    <!-- Formulario a la izquierda, foto pegada al borde derecho -->
+    <div class="hero-body is-relative">
+      <div class="is-overlay is-flex is-justify-content-flex-end is-align-items-center is-hidden-mobile">
+        <img src="img/limones.png" width="261" height="497" alt="Plate with lemon slices">
+      </div>
+      <div class="container">
+        <div class="columns">
+          <form class="column is-half">
+            <h1 class="title is-1 has-text-black">CONTACT US</h1>
+
+            <div class="field">
+              <label class="label has-text-black" for="name">Name</label>
+              <div class="control">
+                <input class="input" type="text" id="name" name="name" autocomplete="name">
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="label has-text-black" for="phone">Phone number</label>
+              <div class="control">
+                <input class="input" type="tel" id="phone" name="phone" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="label has-text-black" for="email">Email</label>
+              <div class="control">
+                <input class="input" type="email" id="email" name="email" autocomplete="email">
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="label has-text-black" for="message">Message</label>
+              <div class="control">
+                <textarea class="textarea" id="message" name="message" rows="7"></textarea>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- La misma foto en el móvil, debajo del formulario -->
+    <div class="hero-foot is-hidden-tablet">
+      <div class="is-flex is-justify-content-flex-end">
+        <img src="img/limones.png" width="261" height="497" alt="Plate with lemon slices">
+      </div>
+    </div>
+
+  </section>
+
+</body>
+</html>

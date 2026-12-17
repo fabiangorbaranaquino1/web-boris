@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fruits shop</title>
+  <meta name="claude:search" content="Landing page for a fruit shop built only with the Bulma CSS framework: navbar, welcome title, two buttons (red and black) and a large photo of a fruit platter.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+</head>
+<body>
+
+  <section class="hero is-fullheight">
+
+    <!-- Menú -->
+    <div class="hero-head">
+      <nav class="navbar pt-4" aria-label="Main menu">
+        <div class="container">
+
+          <!-- Móvil: el menú se abre y cierra con <details>, sin JavaScript -->
+          <details class="is-hidden-desktop">
+            <summary class="navbar-brand">
+              <a class="navbar-item" href="index.html">
+                <img src="img/logo-bulma.png" alt="Bulma">
+              </a>
+              <span class="navbar-burger has-text-black">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span class="is-sr-only">Open menu</span>
+              </span>
+            </summary>
+            <div class="navbar-menu is-active">
+              <a class="navbar-item has-text-black has-text-weight-bold" href="index.html" aria-current="page">Home</a>
+              <a class="navbar-item has-text-grey-dark" href="#">Fruits</a>
+              <a class="navbar-item has-text-grey-dark" href="#">Services</a>
+              <a class="navbar-item has-text-grey-dark" href="contacto.html">Contact us</a>
+            </div>
+          </details>
+
+          <!-- Escritorio: logo a la izquierda, enlaces a la derecha -->
+          <div class="navbar-brand is-hidden-touch">
+            <a class="navbar-item" href="index.html">
+              <img src="img/logo-bulma.png" alt="Bulma">
+            </a>
+          </div>
+          <div class="navbar-menu">
+            <div class="navbar-end">
+              <a class="navbar-item has-text-black has-text-weight-bold" href="index.html" aria-current="page">Home</a>
+              <a class="navbar-item has-text-grey-dark" href="#">Fruits</a>
+              <a class="navbar-item has-text-grey-dark" href="#">Services</a>
+              <a class="navbar-item has-text-grey-dark" href="contacto.html">Contact us</a>
+            </div>
+          </div>
+
+        </div>
+      </nav>
+    </div>
+
+    <!-- Texto a la izquierda, foto a la derecha -->
+    <div class="hero-body">
+      <div class="container">
+        <div class="columns is-vcentered is-variable is-6">
+          <div class="column is-half">
+            <h1 class="title is-1 has-text-black">WELCOME TO OUR FRUITS SHOP</h1>
+            <p class="has-text-grey-dark mb-5">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+            <div class="buttons">
+              <a class="button is-danger is-medium is-rounded has-background-danger-40 has-text-white" href="#">SHOP NOW</a>
+              <a class="button is-black is-medium is-rounded has-text-white" href="contacto.html">CONTACT US</a>
+            </div>
+          </div>
+          <div class="column is-half">
+            <figure class="image">
+              <img src="img/frutas.png" width="624" height="448" alt="White platter with kiwi, dragon fruit, orange, melon and a bowl of blueberries">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+</body>
+</html>
